@@ -1,4 +1,4 @@
-# cimaa
+# icestarengine
 
 This repo is currently in active development and considered in alpha release.
 
